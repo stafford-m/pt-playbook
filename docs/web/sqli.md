@@ -1,6 +1,6 @@
 # SQL Injection
 
-## Generatl Usage
+## General Usage
 
 MYSQL sign-in
 ```bash
