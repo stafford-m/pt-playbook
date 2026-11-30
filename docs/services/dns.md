@@ -16,36 +16,29 @@ Getting records
 ```bash
 dig @$ip $domain ANY
 ```
-
 ```bash
 host -t $rtype $url
 ```
-
 using windows
 ```bash
 nslookup -type=TXT $url $dnsserver
 ```
-
 Resolve host to ip
 ```bash
 host $url
 ```
-
 standard scan
 ```bash
 dnsrecon -d megacorpone.com -t std
 ```
-
 bruteforce scan
 ```bash
 dnsrecon -d megacorpone.com -t brt
 ```
-
 autoenum most things
 ```bash
 dnsenum $url
 ```
-
 Attempt zone transfer
 ```bash
 dig @$ip $domain AXFR

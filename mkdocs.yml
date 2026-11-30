@@ -83,3 +83,4 @@ nav:
       - services/kerberos.md
       - services/msrpc.md
       - services/winrm.md
+      - services/git.md

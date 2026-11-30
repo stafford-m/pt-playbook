@@ -8,6 +8,10 @@ List exports (no auth needed, most important command)
 ```bash
 showmount -e $ip
 ```
+Create mount point
+```bash
+mkdir /mnt/nfs-name
+```
 Mount an export
 ```bash
 mount -t nfs $ip:/export/path /mnt/nfs

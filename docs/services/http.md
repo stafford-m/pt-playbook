@@ -34,6 +34,11 @@ wpscan
 wpscan --url http://$ip -U 'username1,username2' --enumerate u
 ```
 
+We use froxbuster in this house
+```bash
+feroxbuster -u https://$ip -w wordlist.txt -r -d 3
+```
+
 use ffuf recursively
 ```bash
 ffuf -c -w \\

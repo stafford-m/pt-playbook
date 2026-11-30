@@ -12,3 +12,7 @@ Create ssh key
 ```bash
 ssh-keygen -t rsa -f mykey -N ''
 ```
+Public key scumming
+```bash
+echo "public_key" > /root/.ssh/authorized_keys
+```
