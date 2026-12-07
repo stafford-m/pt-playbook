@@ -85,3 +85,5 @@ nav:
       - services/msrpc.md
       - services/winrm.md
       - services/git.md
+      - services/mssql.md
+      - services/mysql.md
