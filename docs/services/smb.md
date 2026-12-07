@@ -72,6 +72,11 @@ __some nmap scripts check for exploitable versions__
 nmap -v -p 139,445 --script smb-os-discovery 192.168.50.152
 ```
 
+SAMRDump for user enumeration
+```bash
+impacket-samrdump CORP/jdoe:'Password123!'@10.10.10.5
+```
+
 windows tools
 ```bash
 net view \\dc01 /all

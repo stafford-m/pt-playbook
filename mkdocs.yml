@@ -54,6 +54,7 @@ nav:
       - activedirectory/kerberoasting.md
       - activedirectory/silvertickets.md
       - activedirectory/dcsync.md
+      - activedirectory/cpassword.md
   - Resources:
       - resources/poisoned_bin.md
       - resources/web_payloads.md
